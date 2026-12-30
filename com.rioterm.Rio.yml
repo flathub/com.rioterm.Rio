@@ -37,8 +37,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/raphamorim/rio.git
-        commit: 54f7f9257ba84af84cccfc087fe4be50da6f1ded
-        tag: v0.5.32
+        commit: e32b0f89cdef5734909826fca2c0f3e771c3d7dd
+        tag: v0.6.1
 
         x-checker-data:
           type: json
